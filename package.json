@@ -1,9 +1,8 @@
 {
-  "name": "filo",
+  "name": "@mrjf/filo",
   "version": "0.1.0",
   "description": "Generic TypeScript annotation library for immutable text.",
   "license": "MIT",
-  "private": true,
   "type": "module",
   "main": "./src/index.ts",
   "types": "./src/index.ts",
@@ -27,5 +26,14 @@
     "bun-types": "1.3.14",
     "typescript": "6.0.3",
     "vite": "^5.4.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrjf/filo.git"
+  },
+  "files": [
+    "src",
+    "LICENSE",
+    "README.md"
+  ]
 }
